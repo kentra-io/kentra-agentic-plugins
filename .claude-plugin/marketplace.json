@@ -8,15 +8,6 @@
   },
   "plugins": [
     {
-      "name": "adr-sourced-constitution",
-      "source": { "source": "github", "repo": "kentra-io/adr-sourced-constitution" },
-      "skills": ["./skills/constitution-init"],
-      "description": "Bootstrap skill (constitution-init) for the adr-sourced-constitution primitive: interviews and scaffolds a project's constitution (event-sourced ADR log → deterministic constitution.md). Ongoing-governance skills are installed into the governed repo by `constitution init`, not bundled here.",
-      "license": "MIT",
-      "category": "sdlc",
-      "keywords": ["adr", "governance", "constitution", "sdd", "spec-driven"]
-    },
-    {
       "name": "kentra-rpir",
       "source": { "source": "github", "repo": "kentra-io/kentra-rpir" },
       "description": "Runs one change through plan → implement → review: one planning session writes the spec and a coarse milestoned-plan-dag plan, premises researched in the background by a session research pool (lookup, spike, researcher, advisor), one joint review of spec and plan, Opus milestone leads briefing fresh Sonnet implementers in parallel git worktrees, a fresh verifier per milestone, a retro read from the session transcripts that feeds a registry of recurring failures, plans spanning several repositories, and an optional background audit. Needs the milestoned-plan-dag CLI 0.5.0 or later.",
