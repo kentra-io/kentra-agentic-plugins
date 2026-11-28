@@ -11,9 +11,8 @@ Kentra's primitives are **neutral, reusable, MIT** and each lives in its own rep
 (`milestoned-plan-dag`, `kentra-rpir`, …). They carry only `plugin.json` + `skills/`
 — no branding, no `kentra-` prefix.
 
-This catalog is where the branding lives. It is to **distribution** what
-[`kentra-sdlc`](../kentra-sdlc.md) is to **methodology**: the branded composition of neutral
-primitives. Registering it once surfaces the whole suite, and adding a new primitive is a
+This catalog is where the branding lives: the branded composition of neutral
+primitives for distribution. Registering it once surfaces the whole suite, and adding a new primitive is a
 one-line change here rather than a new marketplace registration on every machine.
 
 ## Register (once, user scope)
