@@ -35,7 +35,7 @@ before pushing, register its working tree directly instead:
 
 | Plugin | Status |
 | --- | --- |
-| `kentra-rpir` | Live (v0.6) — plan → implement → review for one change: spec and coarse plan in one session with a background research pool; Opus milestone leads with fresh implementers in worktrees, a fresh verifier per milestone; transcript-based retros. Replaces `spec-lifecycle`. |
+| `kentra-rpir` | Live (v0.9) — plan → implement → review for one change: spec and coarse plan in one session with a background research pool; one implementer per milestone in parallel worktrees, each merge gated on its check, a conformance pass at the end; transcript-based retros. Replaces `spec-lifecycle`. |
 | `milestoned-plan-dag` | Live (v0.4) — authoring skill `plan-author` for the machine-first YAML plan format (a DAG of verifiable milestones, each a mergeable deliverable). |
 | `kentra-skills` | Live — `java-hexagonal` (framework-neutral hexagonal JVM architecture), `testcontainers-java` (portable Testcontainers-Java patterns), and `subagent-workflow` (orchestrator/implementer/verifier subagent loop). |
 
